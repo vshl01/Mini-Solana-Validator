@@ -1,0 +1,38 @@
+{
+  "name": "mini-solana-validator",
+  "version": "1.0.0",
+  "description": "A production-grade, in-memory Solana-compatible JSON-RPC server",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "dev": "npx tsx watch src/index.ts",
+    "build": "tsc",
+    "test:example": "npx tsx examples/client-example.ts"
+  },
+  "keywords": [
+    "solana",
+    "blockchain",
+    "validator",
+    "rpc",
+    "json-rpc",
+    "spl-token"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.3.11",
+    "bs58": "^5.0.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
